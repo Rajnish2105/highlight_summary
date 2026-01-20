@@ -1,0 +1,16 @@
+[project]
+name = "highlights-summary"
+version = "0.1.0"
+description = "Langgraph fastapi based summary and highlight maker ai model api."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "cachetools>=6.2.4",
+    "dotenv>=0.9.9",
+    "fastapi>=0.128.0",
+    "langchain-core>=1.2.7",
+    "langchain-groq>=1.1.1",
+    "langgraph>=1.0.6",
+    "pydantic>=2.12.5",
+    "uvicorn>=0.40.0",
+]
